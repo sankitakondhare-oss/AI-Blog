@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LangGraph is helping teams build resilient agent flows | NovaMind AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">N</span>
+          <span>NovaMind</span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html#featured">Featured</a>
+          <a href="index.html#topics">Topics</a>
+          <a href="index.html#newsletter">Newsletter</a>
+        </nav>
+        <a href="index.html#featured" class="btn btn-primary">Read latest</a>
+      </div>
+    </header>
+
+    <main class="blog-page">
+      <section class="blog-hero">
+        <div class="container blog-hero-inner">
+          <span class="tag tag-pink">LangGraph</span>
+          <h1>LangGraph is helping builders design resilient AI agent graphs.</h1>
+          <p>
+            Graph-based orchestration is increasingly important in complex agent systems, where step-by-step reasoning,
+            loops, and human review need to be modeled clearly and predictably.
+          </p>
+          <div class="blog-meta">
+            <span>By NovaMind Editorial</span>
+            <span>May 9, 2026</span>
+            <span>7 min read</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="container blog-shell">
+        <article class="blog-article">
+          <img src="assets/langgraph.svg" alt="AI workflow graph and nodes" />
+          <div class="blog-copy">
+            <p>
+              The hardest part of agentic AI is not turning a prompt into a response. It is coordinating actions over
+              time while keeping a handle on retries, branching, memory, and review states. LangGraph addresses this by
+              structuring workflows as graphs with explicit transitions.
+            </p>
+
+            <h2>Why graph orchestration matters</h2>
+            <p>
+              Simple prompt chains are enough for narrow tasks. But once AI steps start interacting with external actions,
+              retrieval, or human review, the system becomes stateful. A graph makes those transitions transparent and
+              debuggable, which is essential for production systems.
+            </p>
+
+            <div class="blog-quote">
+              “Reliable agents are easier to reason about when their states, transitions, and failure paths are visible.”
+            </div>
+
+            <h2>Where the framework shines</h2>
+            <p>
+              LangGraph is especially useful for multi-step workflows, looped reasoning, conditional actions, and long-running
+              tasks. It gives teams a way to structure the flow of a workflow without burying logic in brittle prompt
+              instructions or one-off scripts.
+            </p>
+
+            <ul class="blog-knowledge">
+              <li>Model loops and retries with predictable state transitions.</li>
+              <li>Split workflows into clear, inspectable stages.</li>
+              <li>Support human-in-the-loop review and escalation points.</li>
+              <li>Trace execution paths during debugging and optimization.</li>
+            </ul>
+
+            <h2>Design principle</h2>
+            <p>
+              The strongest AI systems are not the ones with the largest prompt. They are the ones with explicit rules,
+              clean state management, and a clear recovery strategy when a step fails or confidence drops.
+            </p>
+
+            <div class="read-more-row">
+              <a href="blog-mcp-servers.html" class="btn btn-secondary">Previous article</a>
+              <a href="blog-ai-workflows.html" class="btn btn-primary">Next article</a>
+            </div>
+          </div>
+        </article>
+
+        <aside class="side-panel">
+          <h3>Related reads</h3>
+          <ul class="side-list">
+            <li><a href="blog-agentic-ai.html">Agentic AI is moving from prototypes to production</a></li>
+            <li><a href="blog-mcp-servers.html">MCP servers as the connector layer</a></li>
+            <li><a href="blog-ai-workflows.html">Using LangChain in modern AI stacks</a></li>
+          </ul>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>© 2026 NovaMind AI Blog</p>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="index.html#featured">Articles</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const cursor = document.querySelector('.cursor');
+      const cursorDot = document.querySelector('.cursor-dot');
+      window.addEventListener('mousemove', (event) => {
+        cursor.style.transform = `translate(${event.clientX}px, ${event.clientY}px)`;
+        cursorDot.style.transform = `translate(${event.clientX}px, ${event.clientY}px)`;
+      });
+      document.querySelectorAll('a, button').forEach((element) => {
+        element.addEventListener('mouseenter', () => cursor.classList.add('active'));
+        element.addEventListener('mouseleave', () => cursor.classList.remove('active'));
+      });
+    </script>
+  </body>
+</html>
